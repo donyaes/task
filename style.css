@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+     box-sizing: border-box;
+}
+body {
+    height: 100vh;
+    width: 100vw;
+}
+#Banner {
+
+    height: 30vh;
+    width: 100vw;
+    overflow: hidden;
+}
+#Main-Body{
+
+    height: 70vh;
+    width: 100vw;
+}
+.Nav-Bar {
+    border-bottom: 2px solid #e9e8e8;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+#Title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 10px;
+}
+.Nav-Item{
+    padding-right:5px;
+    padding-left: 5px;
+    margin-right: 40px;
+}
+.icon {
+    object-position: 0px 2px;
+    width: 15px;
+    padding-right: 2px;
+}
+.Banner_Img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+.Large-Text{
+    text-align: center;
+    font-size: 70px;
+}
+.Container {
+    margin-top: 5%;
+    display: flex;
+    flex-direction: row;
+}
+.Sidebar {
+    width: 20%;
+    height: 100%;
+}
+.Medium-Container {
+    width: 80%;
+    height: 100%;
+}
+.border{
+    border-bottom: 2px solid #1a315d;
+     animation-name: fade-in;
+     animation-duration: 1s;
+}
+
+.Small_Container {
+    height: 200px;
+    width: 250px;
+    border-radius: 6%;
+    padding: 7px;
+    background-color:#f6f6f6;
+    padding-bottom: 15px;
+}
+.Small_Container_Header{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+.Small_Container_Body{
+    background-color:#ffff;
+    border: 1px solid #eee;
+    border-radius: 6%;
+    height: 80%;
+    width: 100%;
+}
+#Status{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: 20px;
+    width: auto;
+    background-color:#dddd;
+    border-radius: 10px;
+    padding: 5px;
+}
+#Status_Circle{
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    background-color:#aaa;
+}
+#Status_Text{
+    font-size: 12px;
+    font-family: "Nunito";
+    margin-left: 5px;
+}
+#Item_Tracker{
+    font-size: 12px;
+    font-family: "Nunito";
+    margin-left: 5px;
+}
+ol{
+    list-style-position: inside;
+}
+@font-face{
+    font-family: "Nunito";
+    src: url("fonts/Nunito-Regular.ttf");
+}
+@keyframes fade-in{
+    0%{
+         border-bottom: 2px solid rgb(26, 49, 93,0);
+    }
+    100%{
+         border-bottom: 2px solid rgb(26, 49, 93,1);
+    }
+}
